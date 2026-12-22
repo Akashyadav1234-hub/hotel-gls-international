@@ -46,16 +46,23 @@ export default function NearbyLandmarks() {
         </div>
 
         {/* Highlighted Connectivity Strip */}
-        <div className="mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 rounded-2xl bg-charcoal px-6 py-5 text-white">
-          <div className="flex flex-wrap items-center justify-center sm:justify-start gap-x-6 gap-y-2 text-sm">
-            <span className="inline-flex items-center gap-2 font-medium text-white/90">
-              <ShoppingBag className="h-4 w-4 text-gold-bright" />
-              Easy access to <strong className="text-white">Lulu Mall Lucknow</strong>
+        <div className="mt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 rounded-2xl bg-charcoal px-5 py-5 sm:px-6 text-white">
+          <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 sm:gap-x-6 text-sm text-left w-full sm:w-auto">
+            <span className="flex items-start sm:items-center gap-2.5 font-medium text-white/90">
+              <ShoppingBag className="mt-0.5 sm:mt-0 h-4 w-4 shrink-0 text-gold-bright" />
+              <span>
+                Easy access to{" "}
+                <strong className="text-white">Lulu Mall Lucknow</strong>
+              </span>
             </span>
-            <span className="inline-flex items-center gap-2 font-medium text-white/90">
-              <TrainFront className="h-4 w-4 text-gold-bright" />
-              Convenient to{" "}
-              <strong className="text-white">Gomti Nagar Railway Station</strong>
+            <span className="flex items-start sm:items-center gap-2.5 font-medium text-white/90">
+              <TrainFront className="mt-0.5 sm:mt-0 h-4 w-4 shrink-0 text-gold-bright" />
+              <span>
+                Convenient to{" "}
+                <strong className="text-white">
+                  Gomti Nagar Railway Station
+                </strong>
+              </span>
             </span>
           </div>
 
@@ -63,7 +70,7 @@ export default function NearbyLandmarks() {
             href={HOTEL_INFO.mapsUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-gold px-5 py-2.5 text-xs sm:text-sm font-semibold text-white transition hover:bg-gold-bright"
+            className="inline-flex w-full sm:w-auto shrink-0 items-center justify-center gap-2 rounded-full bg-gold px-5 py-2.5 text-xs sm:text-sm font-semibold text-white transition hover:bg-gold-bright"
           >
             <Navigation className="h-4 w-4" />
             Get Directions

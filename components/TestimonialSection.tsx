@@ -40,12 +40,12 @@ export default function TestimonialSection() {
         <div
           onMouseEnter={() => setIsPaused(true)}
           onMouseLeave={() => setIsPaused(false)}
-          className="relative rounded-3xl bg-white p-7 sm:p-12 shadow-[0_20px_50px_rgba(26,26,26,0.07)] border border-gold/25 text-center"
+          className="relative rounded-3xl bg-white p-5 sm:p-10 shadow-[0_20px_50px_rgba(26,26,26,0.07)] border border-gold/25 text-center"
         >
           {/* Top Decorative Gold Accent Bar */}
           <div
             aria-hidden="true"
-            className="mx-auto mb-6 h-1 w-16 rounded-full bg-gold"
+            className="mx-auto mb-5 sm:mb-6 h-1 w-14 sm:w-16 rounded-full bg-gold"
           />
 
           {/* Subtle Gold Section Label */}
@@ -54,15 +54,15 @@ export default function TestimonialSection() {
           </p>
 
           {/* Quote Icon */}
-          <div className="mt-7 flex justify-center">
+          <div className="mt-4 sm:mt-6 flex justify-center">
             <Quote
-              className="h-8 w-8 text-gold/40 rotate-180"
+              className="h-7 w-7 sm:h-8 sm:w-8 text-gold/40 rotate-180"
               aria-hidden="true"
             />
           </div>
 
           {/* Active Review Body */}
-          <div className="mt-4 min-h-[180px] sm:min-h-[155px] flex flex-col items-center justify-center transition-opacity duration-300">
+          <div className="mt-3 sm:mt-4 min-h-[210px] sm:min-h-[165px] flex flex-col items-center justify-center transition-opacity duration-300">
             {/* Reviewer Rating Stars */}
             <div
               className="mb-3 flex items-center gap-1 text-gold-bright"
@@ -81,22 +81,22 @@ export default function TestimonialSection() {
               </span>
             </div>
 
-            <blockquote className="font-serif text-lg sm:text-xl lg:text-[22px] font-medium leading-relaxed text-charcoal max-w-2xl">
+            <blockquote className="font-serif text-base leading-relaxed sm:text-xl font-medium text-charcoal max-w-2xl">
               &ldquo;{current.quote}&rdquo;
             </blockquote>
 
-            <div className="mt-6 flex flex-col items-center">
-              <span className="text-base font-bold text-charcoal">
+            <div className="mt-5 sm:mt-6 flex flex-col items-center">
+              <span className="text-sm sm:text-base font-bold text-charcoal">
                 {current.author}
               </span>
-              <span className="text-xs font-medium uppercase tracking-widest text-gold-deep mt-1">
+              <span className="text-[11px] sm:text-xs font-medium uppercase tracking-widest text-gold-deep mt-0.5">
                 {current.role}
               </span>
             </div>
           </div>
 
           {/* Controls: Arrows + Dots */}
-          <div className="mt-8 flex items-center justify-center gap-4">
+          <div className="mt-6 sm:mt-8 flex items-center justify-center gap-4">
             <button
               type="button"
               onClick={showPrev}

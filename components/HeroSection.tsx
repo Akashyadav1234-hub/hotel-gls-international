@@ -57,10 +57,10 @@ export default function HeroSection() {
       />
 
       {/* Content */}
-      <div className="relative z-10 mx-auto w-full max-w-7xl px-4 pb-16 pt-28 sm:px-6 sm:pb-24 lg:px-8">
+      <div className="relative z-10 mx-auto w-full max-w-7xl px-4 pb-16 pt-24 sm:px-6 sm:pb-24 sm:pt-32 lg:px-8">
         <div className="max-w-3xl">
           {/* Rating Badge */}
-          <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-gold-bright/50 bg-charcoal/60 px-4 py-1.5 backdrop-blur-md">
+          <div className="mb-4 sm:mb-5 inline-flex items-center gap-2 rounded-full border border-gold-bright/50 bg-charcoal/60 px-3.5 py-1.5 backdrop-blur-md">
             <div className="flex items-center gap-0.5 text-gold-bright">
               <Star className="h-3.5 w-3.5 fill-current" />
               <Star className="h-3.5 w-3.5 fill-current" />
@@ -73,33 +73,33 @@ export default function HeroSection() {
             </span>
           </div>
 
-          <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] tracking-tight text-white drop-shadow-sm">
+          <h1 className="font-serif text-3xl leading-tight sm:text-5xl lg:text-6xl font-bold sm:leading-[1.1] tracking-tight text-white drop-shadow-sm">
             Memorable Stays &amp; Grand Celebrations in{" "}
             <span className="text-gold-bright">Lucknow</span>
           </h1>
 
-          <p className="mt-4 max-w-2xl text-base sm:text-lg text-white/90 font-normal leading-relaxed">
+          <p className="mt-3 sm:mt-4 max-w-2xl text-sm sm:text-base text-white/90 font-normal leading-relaxed">
             22 Well-Equipped Rooms · Banquet Hall (150 Pax) near Sushant Golf
             City.
           </p>
 
           {/* CTAs */}
-          <div className="mt-8 flex flex-wrap items-center gap-4">
+          <div className="mt-6 sm:mt-8 flex flex-wrap items-center gap-3 sm:gap-4">
             <a
               href={bookUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2.5 rounded-full bg-gold px-7 py-3.5 text-sm sm:text-base font-semibold text-white shadow-lg shadow-charcoal/30 transition-all duration-200 hover:bg-gold-bright hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+              className="inline-flex items-center justify-center gap-2 rounded-full bg-gold px-4 py-2.5 text-sm sm:px-6 sm:py-3 sm:text-base font-semibold text-white shadow-lg shadow-charcoal/30 transition-all duration-200 hover:bg-gold-bright hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
             >
-              <WhatsAppIcon className="h-5 w-5" />
+              <WhatsAppIcon className="h-4 w-4 sm:h-5 sm:w-5" />
               Book on WhatsApp
             </a>
 
             <a
               href="#gallery"
-              className="inline-flex items-center justify-center gap-2 rounded-full border border-white/60 bg-white/10 px-7 py-3.5 text-sm sm:text-base font-semibold text-white backdrop-blur-md transition-all duration-200 hover:bg-white hover:text-charcoal hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+              className="inline-flex items-center justify-center gap-2 rounded-full border border-white/60 bg-white/10 px-4 py-2.5 text-sm sm:px-6 sm:py-3 sm:text-base font-semibold text-white backdrop-blur-md transition-all duration-200 hover:bg-white hover:text-charcoal hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold"
             >
-              <Images className="h-5 w-5" />
+              <Images className="h-4 w-4 sm:h-5 sm:w-5" />
               Explore Photos
             </a>
           </div>
@@ -109,7 +109,7 @@ export default function HeroSection() {
       {/* Subtle Slide Dot Indicators */}
       <div
         aria-label="Hero slideshow controls"
-        className="absolute bottom-11 sm:bottom-14 right-5 sm:right-8 z-10 flex items-center gap-2"
+        className="absolute bottom-6 sm:bottom-12 right-4 sm:right-8 z-10 flex items-center gap-2"
       >
         {HERO_SLIDES.map((slide, index) => (
           <button
