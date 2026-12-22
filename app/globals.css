@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-gold: #C89B3C;
+  --color-gold-bright: #D4AF37;
+  --color-gold-deep: #A67E26;
+  --color-gold-soft: #F5ECD7;
+  --color-charcoal: #1A1A1A;
+  --color-charcoal-soft: #2B2B2B;
+  --color-cream: #FAF8F5;
+  --color-cream-dark: #F1ECE3;
+  --color-whatsapp: #25D366;
+  --color-whatsapp-dark: #1DAE54;
+
+  --font-sans: var(--font-plus-jakarta), system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+  }
+
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-charcoal);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Subtle gold scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF8F5;
+}
+::-webkit-scrollbar-thumb {
+  background: #C89B3C;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A67E26;
+}
+
+/* Selection styling */
+::selection {
+  background-color: rgba(200, 155, 60, 0.25);
+  color: #1A1A1A;
+}
+
+@keyframes soft-pulse {
+  0%, 100% {
+    box-shadow: 0 10px 25px rgba(37, 211, 102, 0.35), 0 0 0 0 rgba(37, 211, 102, 0.45);
+  }
+  50% {
+    box-shadow: 0 12px 30px rgba(37, 211, 102, 0.4), 0 0 0 12px rgba(37, 211, 102, 0);
+  }
+}
+
+.whatsapp-float-pulse {
+  animation: soft-pulse 2.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .whatsapp-float-pulse {
+    animation: none;
+  }
+}
